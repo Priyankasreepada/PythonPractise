@@ -19,3 +19,10 @@ python main.py
 ## My GitHub Profile
 
 [Visit my GitHub Profile](https://github.com/Priyankasreepada)
+## Learning Progress
+
+- Python programming fundamentals
+- Git version control
+- GitHub repository management
+- Branching and merging
+- Markdown documentation
