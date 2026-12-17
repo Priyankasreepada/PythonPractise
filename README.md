@@ -26,3 +26,10 @@ python main.py
 - GitHub repository management
 - Branching and merging
 - Markdown documentation
+
+- ## My Next Learning Goals
+
+- Python APIs
+- Generative AI fundamentals
+- Retrieval-Augmented Generation (RAG)
+- AI Agent Development
